@@ -1,7 +1,13 @@
 _Written by SwagLag_
 
+<!-- Place for a nice image here -->
 <p>Welcome to the TC Chemistry Guide!</p>
 <p>Instructions on how to use the chemical laboratory can be found here. However, only information on the "basic" chemicals, and the resources to make them, are included.<p>
+<h2>The chemical laboratory<h2>
+<!-- Insert a chemical laboratory picture here -->
+<p>The chemical laboratory is where all the drugs are synthesized. It has a couple of interactions when you hold the interact button.<p>
+<!-- Add a image of a chemical laboratory with the three buttons here -->
+<p>Increase heat in
 <h2>Resources<h2>
 <table>
  <tr>
@@ -10,29 +16,61 @@ _Written by SwagLag_
   <th>Info</th>
    </tr>
  <tr>
-  <td><!-- Insert Oil Barrel Image here --></td>
+  <td><!-- Insert Respective Image in the first column --></td>
   <td>Oil</td>
   <td>Ignites when thrown, used for fuel and drugs.</td>
    </tr>
  <tr>
-  <td><!-- Insert Methane Gas Image here --></td>
+  <td></td>
   <td>Methane Gas</td>
-  <td>Explodes when it comes in contact with fire, also a precursor for drugs and fuel.</td>
+  <td>Explodes when it comes in contact with fire, also a precursor for some drugs and a ingredient in fuel drums.</td>
    </tr>
  <tr>
-  <td><!-- Insert Mustard Gas Image here --></td>
+  <td></td>
   <td>Mustard Gas</td>
-  <td>Made in the mechanical workshop. Used for making acid, and gassing people.</td>
+  <td>Made in the mechanical workshop from sulphur. Used for making acid, and gassing people.</td>
    </tr>
+ <tr>
+  <td></td>
+  <td>Fuel Drums</td>
+  <td>Made solely using the chemical lab. Used for drugs, and refueling vehicles.</td>
+ <tr>
+  <td></td>
+  <td>Acid Drums</td>
+  <td>Made solely using the chemical lab. Used for drugs, and eats through everything when broken.</td>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Sulphur</td>
+  <td>Found in dirt uncommonly. Used for making explosives, and for making some drugs.</td>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Coal</td>
+  <td>Mostly found in coal mines. Used for making steel, some drugs, and... something else. Some vehicles accept this as a fuel too.</td>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Mythril</td>
+  <td>Found in gold ore uncommonly, more common the closer to the depths. Used for some strong drugs. Huge amounts of it will passively heat the chemical lab.</td>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Enriched Mithril</td>
+  <td>Made in the mythril breeder and as a byproduct of drug reactions. Used for making nuclear weapons of mass destruction, and used in some top-quality drugs. Passively heats even more than mythril.</td>
+   </tr>
+    </table>
+<h2>Basic drug recipes<h2>
 <table>
  <tr>
   <th>Ingredients</th>
   <th>Pressure</th>
   <th>Temperature</th>
   <th>Outcome</th>
-  </tr>
+   </tr>
  <tr>
   <td>
   <td>
   <td>
   <td>
+   </td>
