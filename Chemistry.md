@@ -7,7 +7,8 @@ _Written by SwagLag_
 <!-- Insert a chemical laboratory picture here -->
 <p>The chemical laboratory is where all the drugs are synthesized. It has a couple of interactions when you hold the interact button.<p>
 <!-- Add a image of a chemical laboratory with the three buttons here -->
-<p>Increase heat in
+<p>Increase heat in steps of 100 degrees using the "increase heat" button. Insert reagents by holding the item and then pressing the storage button while holding it.</p>
+<p>Check the recipes section for some basic chemical recipes. But remember, there are a lot more drugs out there. Experiment to find out how they are made.</p>
 <h2>Resources<h2>
 <table>
  <tr>
@@ -69,8 +70,8 @@ _Written by SwagLag_
   <th>Outcome</th>
    </tr>
  <tr>
-  <td>
-  <td>
-  <td>
+  <td>Oil, Methane</td>
+  <td>40000</td>
+  <td>750 °C</td>
   <td>
    </td>
