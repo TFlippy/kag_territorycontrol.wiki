@@ -1,7 +1,7 @@
 _Written by SwagLag_
 
 <p>Welcome to the TC Chemistry Guide!</p>
-<p>Instructions on how to use the chemical laboratory can be found here. However, only information on the "basic" chemicals is included.<p>
+<p>Instructions on how to use the chemical laboratory can be found here. However, only information on the "basic" chemicals, and the resources to make them, is included.<p>
 <h2>RESOURCES<h2>
 <h3>Oil<h3>
 <!-- Add Oil Image here -->
