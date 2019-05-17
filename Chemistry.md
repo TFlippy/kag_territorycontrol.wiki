@@ -71,12 +71,12 @@ _Written by SwagLag_
  <tr>
   <td></td>
   <td>Fiks</td>
-  <td>Fiks heals you overtime and slightly overheals you. Do not take more than one piece of Fiks in half a minute, or the consequences will be dire.</td>
+  <td>Fiks heals overtime and slightly overheals. Do not take more than one piece of Fiks in half a minute, or the consequences will be dire.</td>
    </tr>
  <tr>
   <td></td>
   <td>Stim</td>
-  <td>Makes you super fast. Side effects include: constant jittering (screenshake) and spasms (random LMB triggers)</td>
+  <td>Gives the consumer super speed. Side effects include: constant jittering (screenshake) and spasms (random LMB triggers)</td>
    </tr>
     </table>
 <h2>Basic drug recipes<h2>
