@@ -7,7 +7,7 @@ _Written by SwagLag_
 <!-- Insert a chemical laboratory picture here -->
 <p>The chemical laboratory is where all the drugs are synthesized. It has a couple of interactions when you hold the interact button.<p>
 <!-- Add a image of a chemical laboratory with the three buttons here -->
-<p>Increase heat in steps of 100 degrees using the "increase heat" button. Insert reagents by holding the item and then pressing the storage button while holding it.</p>
+<p>Increase heat in steps of 100 degrees using the "increase heat" button. Increasing the heat increases the pressure as well, although most reagents will increase the pressure even more with additional heat. Insert reagents by holding the item and then pressing the storage button while holding it. Finally, once the correct heat and pressure levels have been reached, press the react button to make the laboratory synthesize drugs once all conditions have been met.</p>
 <p>Check the recipes section for some basic chemical recipes. But remember, there are a lot more drugs out there. Experiment to find out how they are made.</p>
 <h2>Resources<h2>
 <table>
@@ -74,4 +74,22 @@ _Written by SwagLag_
   <td>40000</td>
   <td>750 °C</td>
   <td>Fuel Drums</td>
+   </tr>
+ <tr>
+  <td>Fuel Drums, Mustard Gas</td>
+  <td>20000</td>
+  <td>300 °C</td>
+  <td>Acid Drums</td>
+   </tr>
+ <tr>
+  <td>Mithril, Acid Drums</td>
+  <td>Under 25000</td>
+  <td>Under 1000 °C</td>
+  <td>Fiks</td>
+   </tr>
+ <tr>
+  <td>Sulphur, Acid Drums</td>
+  <td>25000</td>
+  <td>400 °C</td>
+  <td>Stims</td>
    </tr>
