@@ -2,7 +2,7 @@ _Written by SwagLag_
 
 <!-- Place for a nice image here -->
 <p>Welcome to the TC Chemistry Guide!</p>
-<p>Instructions on how to use the chemical laboratory can be found here. However, only information on the "basic" chemicals, and the resources to make them, are included.<p>
+<p>Instructions on how to use the chemical laboratory can be found here. However, only information on some of the "basic" chemicals, and the resources to make them, are included.<p>
 <h2>The chemical laboratory<h2>
 <!-- Insert a chemical laboratory picture here -->
 <p>The chemical laboratory is where all the drugs are synthesized. It has a couple of interactions when you hold the interact button.<p>
