@@ -14,7 +14,7 @@ _Written by SwagLag_
  <tr>
   <th>Picture</th>
   <th>Name</th>
-  <th>Info</th>
+  <th>Description</th>
    </tr>
  <tr>
   <td><!-- Insert Respective Image in the first column --></td>
@@ -52,13 +52,31 @@ _Written by SwagLag_
    </tr>
  <tr>
   <td></td>
-  <td>Mythril</td>
+  <td>Mithril</td>
   <td>Found in gold ore uncommonly, more common the closer to the depths. Used for some strong drugs. Huge amounts of it will passively heat the chemical lab.</td>
    </tr>
  <tr>
   <td></td>
   <td>Enriched Mithril</td>
   <td>Made in the mythril breeder and as a byproduct of drug reactions. Used for making nuclear weapons of mass destruction, and used in some top-quality drugs. Passively heats even more than mythril.</td>
+   </tr>
+    </table>
+<h2>Basic drugs</h2>
+<table>
+ <tr>
+  <th>Picture</th>
+  <th>Name</th>
+  <th>Description</th>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Fiks</td>
+  <td>Fiks heals you overtime and slightly overheals you. Do not take more than one piece of Fiks in half a minute, or the consequences will be dire.</td>
+   </tr>
+ <tr>
+  <td></td>
+  <td>Stim</td>
+  <td>Makes you super fast. Side effects include: constant jittering (screenshake) and spasms (random LMB triggers)</td>
    </tr>
     </table>
 <h2>Basic drug recipes<h2>
