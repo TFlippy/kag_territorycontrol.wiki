@@ -1,4 +1,4 @@
-_Written by Laika, ~~edited by HKG~~_
+_Written by SwagLag, ~~edited by HKG~~_
 
 <!-- Place for a nice image here -->
 Welcome to the TC Chemistry Guide!
