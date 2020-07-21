@@ -6,10 +6,10 @@ Instructions on how to use the chemical laboratory can be found here. However, o
 ## The chemical laboratory
 ![The Chemical Laboratory](https://i.imgur.com/LRiRMf1.png)
 
-make drugs here retart
+The chemical laboratory is where all the drugs are synthesized. It has a couple of interactions when you hold the interact button.
 <!-- Add a image of a chemical laboratory with the three buttons here -->
-Increase heat with the "increase heat" button. Increasing the heat increases the pressure as well, although most reagents will increase the pressure even more with additional heat. Insert reagents by holding the item and then pressing the storage button while holding it. Finally, once the correct heat and pressure levels have been reached, press the react button to make the laboratory synthesize drugs once all conditions have been met.
-insert too much and it explodes like cum in hentai
+Increase heat in steps of 100 degrees using the "increase heat" button. Increasing the heat increases the pressure as well, although most reagents will increase the pressure even more with additional heat. Insert reagents by holding the item and then pressing the storage button while holding it. Finally, once the correct heat and pressure levels have been reached, press the react button to make the laboratory synthesize drugs once all conditions have been met.
+Check the recipes section for some basic chemical recipes. But remember, there are a lot more drugs out there. Experiment to find out how they are made.
 ## Resources
 | Picture | Name             | Description                                                                                                                                                                                        |
 |---------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
